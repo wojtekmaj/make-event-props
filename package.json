@@ -57,5 +57,5 @@
     "url": "git+https://github.com/wojtekmaj/make-event-props.git"
   },
   "funding": "https://github.com/wojtekmaj/make-event-props?sponsor=1",
-  "packageManager": "yarn@4.17.1"
+  "packageManager": "yarn@4.19.0"
 }
